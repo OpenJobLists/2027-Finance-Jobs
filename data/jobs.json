@@ -1,7 +1,7 @@
 {
   "organization": "OpenJobLists",
   "repository": "2027-Finance-Jobs",
-  "updated_at": "2026-12-31T06:33:50Z",
+  "updated_at": "2027-01-01T08:30:52Z",
   "total_active": 165,
   "jobs": [
     {
@@ -2567,27 +2567,6 @@
       "status": "active"
     },
     {
-      "company": "Augustus",
-      "title": "Counterparty/Credit Risk Manager",
-      "category": "finance",
-      "specialty": "corporate-finance",
-      "onet_code": "13-2051.00",
-      "employment_type": "full-time",
-      "experience_level": "senior",
-      "country": "US",
-      "location": "New York, NY",
-      "remote": false,
-      "salary_min": 150000.0,
-      "salary_max": 250000.0,
-      "salary_text": "$150k–$250k",
-      "visa_sponsorship": null,
-      "apply_url": "https://jobs.ashbyhq.com/Augustus/83c125fb-85fb-41b2-83d2-528d85a66354/application",
-      "source": "ashby",
-      "first_seen": "2026-12-31",
-      "posted_at": "2026-10-16",
-      "status": "active"
-    },
-    {
       "company": "Lambda",
       "title": "Senior Analyst - Investor Relations",
       "category": "finance",
@@ -2605,6 +2584,27 @@
       "apply_url": "https://jobs.ashbyhq.com/Lambda/ee4920c8-7454-4163-ac9d-88f547ceb53c/application",
       "source": "ashby",
       "first_seen": "2026-12-09",
+      "posted_at": "2026-10-16",
+      "status": "active"
+    },
+    {
+      "company": "Augustus",
+      "title": "Counterparty/Credit Risk Manager",
+      "category": "finance",
+      "specialty": "corporate-finance",
+      "onet_code": "13-2051.00",
+      "employment_type": "full-time",
+      "experience_level": "senior",
+      "country": "US",
+      "location": "New York, NY",
+      "remote": false,
+      "salary_min": 150000.0,
+      "salary_max": 250000.0,
+      "salary_text": "$150k–$250k",
+      "visa_sponsorship": null,
+      "apply_url": "https://jobs.ashbyhq.com/Augustus/83c125fb-85fb-41b2-83d2-528d85a66354/application",
+      "source": "ashby",
+      "first_seen": "2026-12-31",
       "posted_at": "2026-10-16",
       "status": "active"
     },
